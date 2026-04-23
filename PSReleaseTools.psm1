@@ -3,7 +3,7 @@ Get-ChildItem -Path $PSScriptRoot\functions\*.ps1 |
 ForEach-Object {
     . $_.fullname
 }
-
+#just testing
 #Export the module version to a global variable that will be used in Verbose messages
 $mod = Import-PowerShellDataFile -Path $PSScriptRoot\PSReleaseTools.psd1 -ErrorAction Stop
 $moduleVersion = $mod.ModuleVersion
